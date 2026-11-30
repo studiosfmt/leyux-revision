@@ -607,6 +607,7 @@ html { scroll-behavior: smooth; }
   100% { opacity: 0; transform: scale(1); }
 }
 @media (max-width: 899px) { .lyx .hero__s { animation-name: lyxSlideM; } }
+@media (max-width: 899px) { .lyx .hero__copy { order: 0; } .lyx .hero__form { order: 1; } .lyx .hero__seals { order: 2; } }
 
 
 /* ═══════════════ MODO MAQUETA ═══════════════
