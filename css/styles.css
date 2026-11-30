@@ -488,9 +488,11 @@ html { scroll-behavior: smooth; }
 
 @media (max-width: 899px) {
   .lyx .hero__top .logo, .lyx .pg2__top .logo, .lyx .cover__logo, .lyx .ok__top .logo { width: 70px; }
-  .lyx .hero__media { height: min(92vw, 480px); }
-  .lyx .hero__vid, .lyx .hero__img { object-position: 30% 50%; }
-  .lyx .hero__grid { margin-top: -90px; }
+  /* Móvil: las fotos pasan a ser fondo de todo el hero y el texto sube justo bajo el logo */
+  .lyx .hero__media { position: absolute; inset: 0; height: auto; }
+  .lyx .hero__shade { background: linear-gradient(180deg, rgba(32,33,37,.55) 0%, rgba(32,33,37,.72) 30%, rgba(32,33,37,.9) 55%, var(--ink) 75%); }
+  .lyx .hero__s--team { object-position: 85% 50%; }
+  .lyx .hero__grid { margin-top: 0; padding-top: 104px; }
 }
 
 /* ═══════════════ v3 · feedback del cliente (26-11) ═══════════════ */
