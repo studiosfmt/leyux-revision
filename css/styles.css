@@ -489,10 +489,13 @@ html { scroll-behavior: smooth; }
 @media (max-width: 899px) {
   .lyx .hero__top .logo, .lyx .pg2__top .logo, .lyx .cover__logo, .lyx .ok__top .logo { width: 70px; }
   /* Móvil: las fotos pasan a ser fondo de todo el hero y el texto sube justo bajo el logo */
-  .lyx .hero__media { position: absolute; inset: 0; height: auto; }
-  .lyx .hero__shade { background: linear-gradient(180deg, rgba(32,33,37,.55) 0%, rgba(32,33,37,.72) 30%, rgba(32,33,37,.9) 55%, var(--ink) 75%); }
-  .lyx .hero__s--team { object-position: 85% 50%; }
-  .lyx .hero__grid { margin-top: 0; padding-top: 104px; }
+  /* La foto va en el cuadro superior, completa (4:3, igual que las fotos), y el texto sigue debajo */
+  .lyx .hero__media { position: relative; inset: auto; height: auto; aspect-ratio: 4 / 3; }
+  .lyx .hero__shade { background: linear-gradient(180deg, rgba(32,33,37,.55) 0%, rgba(32,33,37,0) 28%, rgba(32,33,37,0) 70%, var(--ink) 100%); }
+  .lyx .hero__grid { margin-top: -18px; padding-top: 0; }
+  .lyx .hero__s { animation-name: lyxSlideM; }
+  .lyx .hero .eyebrow { font-size: .68rem; letter-spacing: .12em; white-space: nowrap; }
+  .lyx .hero .eyebrow::before { width: 22px; margin-right: 10px; }
 }
 
 /* ═══════════════ v3 · feedback del cliente (26-11) ═══════════════ */
@@ -594,6 +597,16 @@ html { scroll-behavior: smooth; }
 .lyx .bleed__fig figcaption { position: absolute; left: 22px; bottom: 18px; z-index: 1; font-size: .9rem; color: rgba(255,255,255,.85); letter-spacing: .02em; }
 @media (max-width: 899px) { .lyx .bleed__fig { aspect-ratio: 4 / 3; order: -1; } }
 @media (min-width: 900px) { .lyx .bleed--split .bleed__in { grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); } .lyx .bleed__fig { max-height: 620px; } }
+
+/* Movil: movimiento suave sin recortar el local */
+@keyframes lyxSlideM {
+  0% { opacity: 0; transform: scale(1.05); }
+  6% { opacity: 1; }
+  33% { opacity: 1; }
+  40% { opacity: 0; transform: scale(1); }
+  100% { opacity: 0; transform: scale(1); }
+}
+@media (max-width: 899px) { .lyx .hero__s { animation-name: lyxSlideM; } }
 
 
 /* ═══════════════ MODO MAQUETA ═══════════════
