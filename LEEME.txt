@@ -18,8 +18,7 @@ FORMULARIO Y CALENDARIO (SON LOS REALES DE GOHIGHLEVEL)
   en la acción al enviar del formulario y del calendario.
 - Las respuestas de descalificación se pueden ver directo:
   no-calificado.html?motivo=lejos | importe | deuda-publica
-- La confirmación muestra la fecha solo si llega: gracias.html?dia=jueves%2027%20de%20noviembre&hora=10:30
-  Sin fecha, esa línea y el botón «Añadir a mi calendario» se ocultan.
+- La página de gracias es genérica: la fecha y la hora van en el correo de la cita.
 
 LO QUE HAY QUE REVISAR (DISEÑO)
 - Hero con fotos reales del despacho y del equipo que se suceden con movimiento suave (sin vídeo).
@@ -35,7 +34,7 @@ IMÁGENES
 
 TEXTOS QUE AÑADIMOS Y NECESITAN APROBACIÓN
 - «Son ejemplos de casos reales del despacho, no una promesa: cada caso es distinto y la decisión es siempre del juez.»
-- Si no llega la fecha de la cita: «Revisa tu correo: ahí tienes la fecha y la hora de tu cita.»
+- En la confirmación: «Revisa tu correo: ahí tienes la fecha y la hora de tu cita.»
 - Títulos de «no calificado»: «Atendemos cada caso en persona» y «Nuestro servicio empieza en 25.000 €».
 - Se usa la fachada de noche en la franja «Tener deudas no te convierte en una mala persona».
 

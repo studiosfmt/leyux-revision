@@ -15,7 +15,7 @@
   /* ── Etiqueta de maqueta ── */
   var badge = el('div', 'demo-badge', '<b>Maqueta</b><span>formulario y calendario simulados</span><a href="index.html">Reiniciar</a>');
   badge.querySelector('a').addEventListener('click', function () { try { sessionStorage.clear(); } catch (e) {} });
-  if (!root.querySelector('.ghl-embed')) root.appendChild(badge);
+  /* aviso de maqueta retirado: el formulario y el calendario ya son los reales */
 
   /* ════════════ FORMULARIO POR PASOS (las 7 preguntas del documento 3.3a) ════════════
      Descarte: no puede ir a Almería · debe menos de 25.000 € · solo Hacienda y/o Seguridad Social.

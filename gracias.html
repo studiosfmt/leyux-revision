@@ -9,35 +9,22 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=1796244652">
+<link rel="stylesheet" href="css/styles.css?v=1796246710">
 </head>
 <body>
-<div class="lyx" id="lyx" data-sede="Almería" data-wa-msg="Hola, confirmo mi cita del {día} a las {hora} en el despacho de Almería.">
+<div class="lyx" id="lyx" data-sede="Almería" data-wa-msg="Hola, confirmo mi cita en el despacho de Almería.">
 
-<!-- ═════════ 1 · CONFIRMACIÓN ═════════
-     {día} y {hora} salen de la reserva (?dia=&hora= o ?fecha=). Si no llegan, la línea de fecha se oculta. -->
+<!-- ═════════ 1 · CONFIRMACIÓN (mensaje genérico: la fecha y la hora van en el correo) ═════════ -->
 <section class="ok">
   <div class="ok__media" aria-hidden="true"><img src="img/equipo-despacho.webp" alt="" width="1600" height="1200"><div class="ok__shade"></div></div>
   <header class="ok__top"><img class="logo" src="img/logo-negativo.png" alt="Leyux Abogados" width="140" height="145"></header>
   <div class="ok__in">
     <p class="eyebrow" data-hero>Cita reservada</p>
     <h1 data-split data-hero>Tu consulta <em>está reservada</em></h1>
-    <p class="ok__when" data-hero hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2v4" />
-  <path d="M16 2v4" />
-  <rect width="18" height="18" x="3" y="4" rx="2" />
-  <path d="M3 10h18" />
-  <path d="m9 16 2 2 4-4" /></svg><span><b data-var="dia">{día}</b> a las <b data-var="hora">{hora}</b> · Leyux Abogados, Calle Doctor Martínez Oña, 2, Almería</span></p>
-    <p class="ok__lead" data-hero data-if-date hidden>Te esperamos. Guarda la fecha y la hora en tu calendario para llegar sin prisas.</p>
-    <p class="ok__lead" data-hero data-if-nodate>Te esperamos en Leyux Abogados, Calle Doctor Martínez Oña, 2, Almería. Revisa tu correo: ahí tienes la fecha y la hora de tu cita.</p>
+    <p class="ok__lead" data-hero>Te esperamos en Leyux Abogados, Calle Doctor Martínez Oña, 2, Almería. Revisa tu correo: ahí tienes la fecha y la hora de tu cita.</p>
     <div class="ok__cta" data-hero>
       <a class="btn btn--solid" id="confirmo-cita" href="#" data-wa hidden>Confirmo mi cita <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" />
   <path d="m12 5 7 7-7 7" /></svg></a>
-      <a class="btn btn--line" id="add-calendario" href="#" data-addcal hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2v4" />
-  <path d="M16 2v4" />
-  <path d="M21 13V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h8" />
-  <path d="M3 10h18" />
-  <path d="M16 19h6" />
-  <path d="M19 16v6" /></svg>Añadir a mi calendario</a>
     </div>
   </div>
 </section>
@@ -106,9 +93,7 @@
 <!-- ═════════ 5 · CAMBIAR LA CITA ═════════ -->
 <section class="change">
   <div class="wrap wrap--narrow change__in reveal">
-    <p>Mejor cambiarla que perderla. Elige otro día en un minuto.</p>
-    <a class="btn btn--line" id="cambiar-cita" href="#" data-resched>¿No puedes ir? Cambia tu cita <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" />
-  <path d="m12 5 7 7-7 7" /></svg></a>
+    <p>¿No puedes venir? Mejor cambiarla que perderla: revisa el correo de tu cita y avísanos.</p>
   </div>
 </section>
 
@@ -120,7 +105,7 @@
 </footer>
 
 </div>
-<script src="js/main.js?v=1796244652" defer></script>
-<script src="js/demo.js?v=1796244652" defer></script>
+<script src="js/main.js?v=1796246710" defer></script>
+<script src="js/demo.js?v=1796246710" defer></script>
 </body>
 </html>
