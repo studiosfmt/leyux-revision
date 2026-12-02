@@ -15,7 +15,7 @@
   /* ── Etiqueta de maqueta ── */
   var badge = el('div', 'demo-badge', '<b>Maqueta</b><span>formulario y calendario simulados</span><a href="index.html">Reiniciar</a>');
   badge.querySelector('a').addEventListener('click', function () { try { sessionStorage.clear(); } catch (e) {} });
-  root.appendChild(badge);
+  if (!root.querySelector('.ghl-embed')) root.appendChild(badge);
 
   /* ════════════ FORMULARIO POR PASOS (las 7 preguntas del documento 3.3a) ════════════
      Descarte: no puede ir a Almería · debe menos de 25.000 € · solo Hacienda y/o Seguridad Social.
@@ -120,7 +120,7 @@
     }
     render();
   }
-  $$('.ghl-slot[data-slot^="form"]').forEach(buildForm);
+  $$('.ghl-slot[data-slot^="form"]:not(.ghl-embed)').forEach(buildForm);
 
   /* ════════════ CALENDARIO ════════════ */
   function buildCal(slot) {
@@ -169,7 +169,7 @@
       setTimeout(function () { window.location.href = 'gracias.html' + qs; }, 500);
     });
   }
-  $$('.ghl-slot[data-slot^="calendario"]').forEach(buildCal);
+  $$('.ghl-slot[data-slot^="calendario"]:not(.ghl-embed)').forEach(buildCal);
 
   /* ════════════ ENLACES DE LA CONFIRMACIÓN ════════════
      Cambiar cita: vuelve al calendario. */

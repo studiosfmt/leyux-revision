@@ -7,19 +7,17 @@ CÓMO SUBIRLA
 3. La maqueta no se indexa (noindex y robots.txt). Es solo para revisar el diseño.
 
 LAS 4 PÁGINAS DEL EMBUDO
-- index.html          Landing: formulario de 7 preguntas, casos reales, proceso, precio, equipo, FAQ y cierre.
+- index.html          Landing: formulario, casos reales, proceso, precio, equipo, reseñas, FAQ y cierre.
 - cita.html           Paso 2: elegir día y hora (calendario «Cita Almería»).
 - gracias.html        Confirmación de la cita.
 - no-calificado.html  Respuesta para quien no encaja.
 
-QUÉ ES SIMULADO (en el sitio real lo pone GoHighLevel)
-- El formulario y el calendario son maquetas: no guardan datos.
-- Para recorrer el flujo: responde el formulario; al terminar te lleva a cita.html, y al reservar, a gracias.html.
-- Para ver las respuestas de descalificación, contesta en el formulario:
-    · No puedo ir a Almería capital  ->  no-calificado (lejos)
-    · Deuda menor de 25.000 €        ->  no-calificado (importe)
-    · Solo deudas con Hacienda o Seguridad Social  ->  no-calificado (deuda pública)
-  También se pueden abrir directo: no-calificado.html?motivo=lejos | importe | deuda-publica
+FORMULARIO Y CALENDARIO (SON LOS REALES DE GOHIGHLEVEL)
+- Lo que se envíe aquí LLEGA AL CRM: para probar, usar datos de prueba y borrarlos después.
+- El paso de una página a otra (cita, gracias, no-calificado) se configura en GoHighLevel,
+  en la acción al enviar del formulario y del calendario.
+- Las respuestas de descalificación se pueden ver directo:
+  no-calificado.html?motivo=lejos | importe | deuda-publica
 - La confirmación muestra la fecha solo si llega: gracias.html?dia=jueves%2027%20de%20noviembre&hora=10:30
   Sin fecha, esa línea y el botón «Añadir a mi calendario» se ocultan.
 
@@ -43,6 +41,6 @@ TEXTOS QUE AÑADIMOS Y NECESITAN APROBACIÓN
 
 PENDIENTE DE DATOS REALES DEL CLIENTE
 - Teléfono y email públicos, número de WhatsApp (mientras no exista, el botón «Confirmo mi cita» queda oculto).
-- Reseñas reales de Google y vídeo de presentación de José.
+- Vídeo de presentación de José.
 - Confirmar la dirección y la regla de la pregunta de vivienda.
 - Las 2 preguntas del calendario (el documento las dejó en blanco).

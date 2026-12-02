@@ -609,6 +609,16 @@ html { scroll-behavior: smooth; }
 @media (max-width: 899px) { .lyx .hero__s { animation-name: lyxSlideM; } }
 @media (max-width: 899px) { .lyx .hero__copy { order: 0; } .lyx .hero__form { order: 1; } .lyx .hero__seals { order: 2; } }
 
+/* Escritorio: el formulario real de GHL mide ~1040px; las fotos cubren solo la primera pantalla y funden a tinta */
+@media (min-width: 900px) {
+  .lyx .hero__media { height: min(100%, max(100svh, 760px)); }
+  .lyx .hero__shade { background: linear-gradient(90deg, rgba(32,33,37,.92) 0%, rgba(32,33,37,.78) 30%, rgba(32,33,37,.35) 60%, rgba(32,33,37,.15) 100%), linear-gradient(0deg, var(--ink) 0%, rgba(32,33,37,0) 38%), linear-gradient(180deg, rgba(32,33,37,.55) 0%, rgba(32,33,37,0) 25%); }
+  .lyx .hero__seals { align-self: start; }
+}
+
+/* Móvil: el calendario de GHL necesita ~320px; se le quita el margen interior a su tarjeta */
+@media (max-width: 599px) { .lyx .cal.ghl-embed { padding: 0; margin-inline: -12px; overflow: hidden; } }
+
 
 /* ═══════════════ MODO MAQUETA ═══════════════
    Estos estilos solo existen en las páginas locales. NO van a GHL (allí van los iframes reales). */
